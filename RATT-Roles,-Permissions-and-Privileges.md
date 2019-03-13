@@ -1,0 +1,1 @@
+![](http://s3.bradgoodman.com/RATTperms.png)
